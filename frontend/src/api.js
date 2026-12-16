@@ -16,4 +16,5 @@ export function messageFromError(error) {
     (error?.response?.status === 403 ? 'You do not have permission for this action.' :
     error?.message || 'Something went wrong. Please try again.')
 }
+
 export default api
