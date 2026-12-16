@@ -3,6 +3,7 @@ package com.complaintmanagement.controller;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
+
 import java.util.Map;
 
 @RestController
@@ -11,9 +12,9 @@ public class HomeController {
     @GetMapping("/")
     public Map<String, String> home() {
         return Map.of(
-            "application", "Complaint Management System",
-            "status", "Running",
-            "message", "Backend API is working"
+                "application", "Complaint Management System",
+                "status", "Running",
+                "message", "Backend API is working"
         );
     }
 }
